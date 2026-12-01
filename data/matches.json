@@ -374,6 +374,39 @@
         "Dario": 1
       },
       "updatedAt": "2026-11-24T21:22:54.634Z"
+    },
+    {
+      "id": "2026-12-01-9e398c9e5cda",
+      "date": "2026-12-01",
+      "present": [
+        "Max",
+        "Cicalone",
+        "Eros",
+        "Fabio",
+        "Dario",
+        "Alex",
+        "Andrea"
+      ],
+      "winners": [
+        "Alex",
+        "Andrea"
+      ],
+      "goals": {
+        "Max": 1,
+        "Cicalone": 1,
+        "Eros": 2,
+        "Fabio": 2,
+        "Alex": 2,
+        "Andrea": 4
+      },
+      "assists": {
+        "Max": 2,
+        "Cicalone": 1,
+        "Eros": 1,
+        "Alex": 2,
+        "Andrea": 2
+      },
+      "updatedAt": "2026-12-01T20:33:11.850Z"
     }
   ]
 }
