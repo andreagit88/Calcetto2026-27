@@ -408,6 +408,40 @@
         "Fabio": 2
       },
       "updatedAt": "2026-12-01T20:33:11.850Z"
+    },
+    {
+      "id": "2026-12-09-7e561aae4228",
+      "date": "2026-12-09",
+      "present": [
+        "Max",
+        "Cicalone",
+        "Emanuele",
+        "Dario",
+        "Alex",
+        "Andrea",
+        "Daniele"
+      ],
+      "winners": [
+        "Max",
+        "Cicalone",
+        "Emanuele",
+        "Dario"
+      ],
+      "goals": {
+        "Max": 2,
+        "Emanuele": 1,
+        "Dario": 1,
+        "Alex": 1,
+        "Andrea": 1
+      },
+      "assists": {
+        "Cicalone": 1,
+        "Emanuele": 1,
+        "Dario": 2,
+        "Alex": 1,
+        "Andrea": 1
+      },
+      "updatedAt": "2026-12-09T20:28:59.355Z"
     }
   ]
 }
