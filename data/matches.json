@@ -442,6 +442,47 @@
         "Andrea": 1
       },
       "updatedAt": "2026-12-09T20:28:59.355Z"
+    },
+    {
+      "id": "2026-12-15-ae42ab3cb46c",
+      "date": "2026-12-15",
+      "present": [
+        "Alex",
+        "Peppe",
+        "Andrea",
+        "Emanuele",
+        "Eros",
+        "Cicalone",
+        "Valerio",
+        "Max",
+        "Fabio",
+        "Daniele"
+      ],
+      "winners": [
+        "Alex",
+        "Andrea",
+        "Peppe",
+        "Emanuele",
+        "Eros"
+      ],
+      "goals": {
+        "Max": 1,
+        "Cicalone": 1,
+        "Valerio": 1,
+        "Alex": 1,
+        "Andrea": 2,
+        "Peppe": 1,
+        "Emanuele": 1,
+        "Eros": 1
+      },
+      "assists": {
+        "Cicalone": 1,
+        "Alex": 1,
+        "Andrea": 1,
+        "Emanuele": 1,
+        "Daniele": 1
+      },
+      "updatedAt": "2026-12-15T23:12:00.307Z"
     }
   ]
 }
