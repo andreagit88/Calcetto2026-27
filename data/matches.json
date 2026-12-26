@@ -483,6 +483,43 @@
         "Daniele": 1
       },
       "updatedAt": "2026-12-15T23:12:00.307Z"
+    },
+    {
+      "id": "2026-12-23-65430788cbd4",
+      "date": "2026-12-23",
+      "present": [
+        "Max",
+        "Cicalone",
+        "Eros",
+        "Fabio",
+        "Alex",
+        "Andrea",
+        "Peppe",
+        "Stefano",
+        "Dario"
+      ],
+      "winners": [
+        "Max",
+        "Cicalone",
+        "Eros",
+        "Fabio"
+      ],
+      "goals": {
+        "Max": 3,
+        "Cicalone": 1,
+        "Eros": 2,
+        "Alex": 1,
+        "Andrea": 3,
+        "Dario": 1
+      },
+      "assists": {
+        "Cicalone": 1,
+        "Eros": 1,
+        "Fabio": 1,
+        "Peppe": 1,
+        "Stefano": 1
+      },
+      "updatedAt": "2026-12-26T20:42:35.230Z"
     }
   ]
 }
